@@ -1,2 +1,20 @@
 fileFormatVersion: 2
 guid: 1786012d4b7180546b3bfdd8e089769b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - inputActions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  - bulletHolePrefab: {fileID: 7913011119312630297, guid: 083a3994d071a6342be0df70082c934b, type: 3}
+  - redLight: {instanceID: 0}
+  - yellowLight: {instanceID: 0}
+  - greenLight: {instanceID: 0}
+  - levelText: {instanceID: 0}
+  - scoreText: {instanceID: 0}
+  - messageText: {instanceID: 0}
+  - gameOverPanel: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
