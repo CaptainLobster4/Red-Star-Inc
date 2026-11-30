@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 
@@ -345,6 +346,7 @@ public class QuickDrawManager : MonoBehaviour
         UpdateUI();
 
         if (gameOverPanel != null) gameOverPanel.SetActive(true);
+        SceneManager.LoadScene("Lose Screen");
         if (autoRestartDelay > 0f) Invoke(nameof(Restart), autoRestartDelay);
     }
 
