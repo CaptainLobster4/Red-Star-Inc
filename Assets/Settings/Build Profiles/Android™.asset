@@ -98,33 +98,6 @@ MonoBehaviour:
     m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen.unity
     m_guid: 9b509bdda2d6d994abbdef1998fb41a7
   - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen 2 to 3.unity
-    m_guid: b772f80ad5382bb4c8018fcb363b4645
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T1 to T2.unity
-    m_guid: 32adcba36c7a7ab4e9d0382b215f1f45
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T4_Preboss 1.unity
-    m_guid: 35b0dece4d9b1c943b2bbd68aa00d5d6
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T4_L1 to L2.unity
-    m_guid: 1ef08fe7ba0c9744e95613fc7765fbd5
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T3_Preboss.unity
-    m_guid: b8340adafe34eb5458bec11c6de58729
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T3_L1 to L2.unity
-    m_guid: 747430bfa97550a46b5a48a459771d10
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T2_Preboss.unity
-    m_guid: 9bcf1f4ae41dda244a1369e4a4cf7bd8
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T2_L1 to L2.unity
-    m_guid: 69b350d5a38b13b4e8ac6110c3e65365
-  - m_enabled: 1
-    m_path: Assets/Scenes/Levels/Shop Screens/Shop Screen T2 to T3.unity
-    m_guid: 0b7d6ac66a7e3a94bbf6ae3874a0ec9b
-  - m_enabled: 1
     m_path: Assets/Scenes/Levels/Bosses/LV_Boss_T4.unity
     m_guid: 7bcb8df1130454a41b49823be87345fd
   - m_enabled: 1
@@ -136,6 +109,9 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/Levels/Bosses/LV_Boss_T1.unity
     m_guid: 7c2ff1f4caf7ca64e86b7c5041b73919
+  - m_enabled: 1
+    m_path: Assets/Scenes/Quick Draw/Quick_Draw.unity
+    m_guid: 55bcfe003073c71479c3dceba479e6c4
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

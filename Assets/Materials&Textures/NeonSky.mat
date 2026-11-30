@@ -53,6 +53,6 @@ Material:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _GroundColor: {r: 0.30368447, g: 0, b: 0.4245283, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
-    - _SkyTint: {r: 0, g: 0.6509434, b: 0.2116569, a: 1}
+    - _SkyTint: {r: 0.83126223, g: 0, b: 0.8679245, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
